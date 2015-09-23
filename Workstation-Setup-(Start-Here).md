@@ -4,7 +4,7 @@ Following this guide will help you set up your workstation in order to interact 
 Zoidbot should already be set up and ready to connect to and is currently running [ROS Indigo.](http://wiki.ros.org/indigo) If this is not the case please follow [this guide (coming soon)](#) to set up Baxter.
 
 #Prerequisites
-Your workstation, here after referred to as PC, should be running Ubunutu 14.04 and have ROS Indego installed. Please follow [these instructions](http://wiki.ros.org/indigo/Installation/Ubuntu) to install ROS.
+Your workstation, here after referred to as PC, should be running Ubunutu 14.04 and have ROS Indigo installed. Please follow [these instructions](http://wiki.ros.org/indigo/Installation/Ubuntu) to install ROS.
 
 #Workstation Setup
 
