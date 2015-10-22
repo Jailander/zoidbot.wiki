@@ -34,7 +34,7 @@
 * 10:45 Spotlights (everybody 2 min max)
 * 11:15 First invited Talk
 * 12:00 lunch break
-* 13:00 Demos
+* 13:00 Demos (ask Book & Latte)
 * 14:30 2nd invited talk
 * 15:00 Funding opportunities
 * 15:30 Coffee break
