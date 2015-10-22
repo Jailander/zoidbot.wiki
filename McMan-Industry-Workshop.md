@@ -19,6 +19,7 @@
 * ?, InnovateUK (for funding opportunities)
 * ?, someone from CoS research office
 * ?, Lincoln Council?
+* SMT, UoL (HoC, VCm HoSs, Chris Bingham)
 
 
 ## Whom to ask for more ideas
